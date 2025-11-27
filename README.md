@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+![farid](img/github-header-banner.png)
 <!--
 **Farid12443/Farid12443** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
